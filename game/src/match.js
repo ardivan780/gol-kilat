@@ -37,6 +37,7 @@ import { nearestToBall, penaltyKeeperSide, penaltyShooterAim, updateAi } from '.
 import { createTournament, playOtherSemi, recordFinal, recordSemi } from './tournament.js';
 import { addFlash, addShake, burstConfetti, burstSparks, createEffects, stepEffects } from './effects.js';
 import { KEY } from './input.js';
+import { playCheer, playClick, playHorn, playKick, playPost, playWhistle } from './audio.js';
 
 export const STATES = {
   MENU: 'menu',
